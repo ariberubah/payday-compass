@@ -1,0 +1,32 @@
+{
+  "invoice_id": "PROJECT-001",
+  "fiat_amount": "1500000",
+  "currency": "IDR",
+  "network": "Solana mainnet",
+  "token": "USDC",
+  "recipient": "mvines9iiHiQTysrwkJjGf2gb9Ex9jXJX8ns3qwf2kN",
+  "comparisons": {
+    "SOL": {
+      "amount": "1.187991325",
+      "price": "1262635.4826551208",
+      "source_updated_at": 1796351326
+    },
+    "USDC": {
+      "amount": "81.511460",
+      "price": "18402.320375243533",
+      "source_updated_at": 1796351326
+    }
+  },
+  "amount": "81.511460",
+  "created_at": 1796351330,
+  "expires_at": 1796351450,
+  "source": "https://api.coingecko.com/api/v3/simple/price?ids=solana%2Cusd-coin&vs_currencies=usd%2Cidr%2Ceur&include_last_updated_at=true&precision=full",
+  "solana_pay_url": "solana:mvines9iiHiQTysrwkJjGf2gb9Ex9jXJX8ns3qwf2kN?amount=81.511460&label=Payday%20Compass&message=Invoice%20PROJECT-001&spl-token=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "status": "unpaid — payment not checked",
+  "notes": [
+    "Indicative market conversion, not a guaranteed exchange or settlement rate.",
+    "Payer network fees and possible token-account creation costs are additional.",
+    "Copied Solana Pay links do not enforce expiry. Requote before paying.",
+    "Address format is checked; ownership and account type are not verified onchain."
+  ]
+}

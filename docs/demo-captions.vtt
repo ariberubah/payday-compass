@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.182 --> 00:00:04.186
+Payday Compass: a working invoice companion for freelancers paid on Solana.
+
+2
+00:00:05.246 --> 00:00:09.247
+Convert an IDR invoice to USDC using its reported CoinGecko price. not an assumed peg.
+
+3
+00:00:09.247 --> 00:00:13.247
+Inspect the full recipient. rate and source timestamp. This recording uses a public example address.
+
+4
+00:00:13.322 --> 00:00:17.323
+Copy a standards-based Solana Pay request. No payment is signed or sent by this app.
+
+5
+00:00:17.369 --> 00:00:21.369
+Editing the amount or token clears the old invoice. so a new quote is required.
+
+6
+00:00:21.573 --> 00:00:25.574
+Generate native SOL instead and export the invoice. including source and validity timestamps.
+
+7
+00:00:25.574 --> 00:00:29.575
+Quotes expire. Copied links cannot enforce expiry. Payment status remains unpaid and unverified.
