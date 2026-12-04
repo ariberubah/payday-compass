@@ -83,7 +83,7 @@ Market data provided by [CoinGecko](https://www.coingecko.com/en/api).
 - [x] Two genuine screenshots and an English-captioned local demo recording.
 - [x] Separate public GitHub repo and live deployment; browser verified.
 - [x] Public embedded demo asset (31 seconds, English captions).
-- [ ] Supply a YouTube/Loom/X video URL in the competition submission.
+- [x] Public X demo: https://x.com/certfiedmoron/status/2128718115077062746
 - [ ] Complete participant profile, then submit on Superteam Earn.
 
 ## Working demo and screenshots

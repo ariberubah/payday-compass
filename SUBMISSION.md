@@ -24,7 +24,9 @@ two genuine screenshots and a local English-captioned demo under three minutes.
 
 **Public demo asset:** https://ariberubah.github.io/payday-compass/demo.mp4
 
-**Remaining:** YouTube/Loom/X demo URL and completed participant profile.
+**Demo video on X:** https://x.com/certfiedmoron/status/2128718115077062746
+
+**Remaining:** Completed participant profile and final submission through Earn.
 
 **Limits:** A market quote and payment request, not a swap, settlement guarantee
 or receipt. No signing, broadcast or payment confirmation. Copied transfer links
