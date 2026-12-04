@@ -18,11 +18,16 @@ the build window. A separate product from the Analytics entry.
 **Validation:** Seven unit tests, live API and Chromium flow checks, mobile layout,
 two genuine screenshots and a local English-captioned demo under three minutes.
 
-**Links required before submission:** separate public GitHub repo, public live
-demo, public video URL, confirmed participant profile.
+**Public app:** https://ariberubah.github.io/payday-compass/
+
+**Public GitHub:** https://github.com/ariberubah/payday-compass
+
+**Public demo asset:** https://ariberubah.github.io/payday-compass/demo.mp4
+
+**Remaining:** YouTube/Loom/X demo URL and completed participant profile.
 
 **Limits:** A market quote and payment request, not a swap, settlement guarantee
 or receipt. No signing, broadcast or payment confirmation. Copied transfer links
 cannot enforce expiry. Mainnet payer fees may apply. Example recordings use a
-public specification address and never send money. Hosting still needs production
-configuration; current server accepts localhost requests only.
+public specification address and never send money. The public demo runs in the
+browser on GitHub Pages; the optional Python server accepts localhost only.

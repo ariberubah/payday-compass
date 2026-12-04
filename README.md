@@ -5,7 +5,7 @@ SOL/USDC on Solana. Compare real market rates, inspect the complete address, and
 download an invoice or copy its standards-based Solana Pay transfer request.
 
 Built from scratch on **4 December 2026** for Long Tail's Consumer Apps track.
-Independent from Liquidity Lens. Public demo is being published at
+Independent from Liquidity Lens. Public demo is published at
 https://ariberubah.github.io/payday-compass/. Not yet entered in the competition.
 
 [Live demo](https://ariberubah.github.io/payday-compass/) ·
@@ -81,9 +81,10 @@ Market data provided by [CoinGecko](https://www.coingecko.com/en/api).
 - [x] Live IDR conversions, both token formats, clipboard and export verified locally.
 - [x] Invoice invalidation, expiry and mobile layout verified in Chromium.
 - [x] Two genuine screenshots and an English-captioned local demo recording.
-- [ ] Separate public GitHub repo and live deployment.
-- [ ] Review the target wallet UX and publish the demo video, up to 3 minutes.
-- [ ] Confirm participant profile/eligibility, then submit on Superteam Earn.
+- [x] Separate public GitHub repo and live deployment; browser verified.
+- [x] Public embedded demo asset (31 seconds, English captions).
+- [ ] Supply a YouTube/Loom/X video URL in the competition submission.
+- [ ] Complete participant profile, then submit on Superteam Earn.
 
 ## Working demo and screenshots
 
